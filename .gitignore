@@ -1,0 +1,43 @@
+# Arduino IDE
+*.hex
+*.eep
+*.elf
+*.map
+*.sym
+*.lss
+*.o
+*.d
+
+# Build files
+build/
+*.bin
+
+# IDE files
+.vscode/
+.idea/
+*.sublime-project
+*.sublime-workspace
+
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+
+# Windows
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+
+# Private credentials (update these in your code before using)
+# credentials.h
+
+# Temporary files
+*~
+*.swp
+*.swo
+*.tmp
+*.bak
+*.old
+
+# Log files
+*.log

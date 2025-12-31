@@ -1,0 +1,4 @@
+CARA MEMASUKKAN LIBRARY
+1. Copy Semua File Yang ada Di dalam Folder Ini
+2. Pastekan di Document > Arduino > Libraries
+3. Selesai.

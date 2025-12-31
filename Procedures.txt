@@ -1,0 +1,10 @@
+Cara Memulai Program
+1. Buka Program
+2. Instal Terlebih dahulu Board ESP8266
+3. Buka File > Preferences > Pastekan Text Berikut tanpa tanda petik "http://arduino.esp8266.com/stable/package_esp8266com_index.json" di Additional Boards Manager URLs: > Pilih OK
+4. Buka Tools > Board : > Boards Manager.. > Cari esp8266 Kemudian Instal(Pastikan Laptop ada Koneksi Internet)
+5. Jika sudah Pilih Close
+6. Untuk Upload Program Pilih Tools > Pilih Board: > ESP8266 Boards > Cari NodeMCU 1.0 (ESP-12E Module) (Pastikan NODE MCU Sudah Terpasang dengan Laptop memakai Kabel Data)
+7. Jika Sudah, Pilih Lagi Tools > Pilih Port Sesuai yang ada pada saat NodeMCU konek dengan Laptop.
+8. Jika Sudah, Pilih Panah ke Kanan (Upload), Tunggu Sampai Done Uploading.
+9. Selesai.
